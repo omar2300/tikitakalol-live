@@ -1,0 +1,7 @@
+{
+  "name":"tikitakalol-live",
+  "main":"dist/server/index.js",
+  "compatibility_date":"2026-03-01",
+  "build":{"command":"node server/build.mjs"},
+  "d1_databases":[{"binding":"DB","database_name":"DB","migrations_dir":"drizzle","database_id": "73f87579-777a-4ecc-8fdb-e8f1cd7f9065"}]
+}
